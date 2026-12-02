@@ -1,0 +1,24 @@
+# Configuration locale (chemins personnels)
+config.ini
+
+# Journaux et verrous
+*.log
+*.lock
+
+# Python
+__pycache__/
+*.pyc
+
+# Données de test / photos
+_A_TRIER/
+_CORBEILLE/
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.mov
+
+# OS
+.DS_Store
+Thumbs.db
+@eaDir/
